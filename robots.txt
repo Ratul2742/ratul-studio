@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Replace with your real domain, then keep in sync with src/config/site.js WEBSITE_URL
+Sitemap: https://www.example.com/sitemap.xml
